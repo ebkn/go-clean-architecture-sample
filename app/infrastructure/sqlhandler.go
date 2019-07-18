@@ -12,7 +12,7 @@ type SqlHandler struct {
 }
 
 func NewSqlHandler() *SqlHandler {
-	conn, err := sql.Open("mysql", "root:@tcp(db:3306)/go-clean-architecture-sample")
+	conn, err := sql.Open("mysql", "root:root@tcp(db:3306)/go-clean-architecture-sample-db")
 	if err != nil {
 		panic(err.Error())
 	}
