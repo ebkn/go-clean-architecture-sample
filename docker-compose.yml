@@ -1,0 +1,29 @@
+---
+version: '3'
+
+services:
+  app:
+    container_name: go-clean-architecture-sample-app
+    build: ./app
+    volumes:
+      - ./app:/app
+    ports:
+      - 3000:3000
+    depends_on:
+      - db
+    links:
+      - db
+    tty: true
+
+  db:
+    container_name: go-clean-architecture-sample-db
+    image: mysql:8.0.13
+    volumes:
+      - ./db/mysql/volumes:/var/lib/mysql
+    ports:
+      - 3306:3306
+    environment:
+      MYSQL_USER: root
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: go-clean-architecture-sample-db
+    tty: true
