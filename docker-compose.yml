@@ -8,7 +8,7 @@ services:
     volumes:
       - ./app:/app
     ports:
-      - 3000:3000
+      - 8080:8080
     depends_on:
       - db
     links:
@@ -18,8 +18,6 @@ services:
   db:
     container_name: go-clean-architecture-sample-db
     image: mysql:8.0.13
-    volumes:
-      - ./db/mysql/volumes:/var/lib/mysql
     ports:
       - 3306:3306
     environment:
