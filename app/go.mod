@@ -1,4 +1,4 @@
-module github.com/ebkn/go-clean-architecture-sample
+module app
 
 go 1.12
 
