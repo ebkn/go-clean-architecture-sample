@@ -2,7 +2,7 @@ package controllers
 
 import (
 	"app/domain"
-	"app/interface/database"
+	"app/interfaces/database"
 	"app/usecase"
 	"strconv"
 )

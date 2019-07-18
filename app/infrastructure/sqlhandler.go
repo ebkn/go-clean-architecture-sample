@@ -1,7 +1,7 @@
 package infrastructure
 
 import (
-	"app/interface/database"
+	"app/interfaces/database"
 	"database/sql"
 
 	_ "github.com/go-sql-driver/mysql"

@@ -1,7 +1,7 @@
 package infrastructure
 
 import (
-	"app/interface/controllers"
+	"app/interfaces/controllers"
 
 	gin "gopkg.in/gin-gonic/gin.v1"
 )
