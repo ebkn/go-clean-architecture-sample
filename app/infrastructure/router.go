@@ -3,7 +3,7 @@ package infrastructure
 import (
 	"app/interfaces/controllers"
 
-	gin "gopkg.in/gin-gonic/gin.v1"
+	"github.com/gin-gonic/gin"
 )
 
 var Router *gin.Engine
