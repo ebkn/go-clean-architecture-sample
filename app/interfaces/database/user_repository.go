@@ -13,6 +13,10 @@ func (repo *UserRepository) Store(u domain.User) (id int, err error) {
 	if err != nil {
 		return
 	}
+	id64, err := result.LastInsertId()
+	if err != nil {
+		return
+	}
 	id = int(id64)
 	return
 }
@@ -38,7 +42,7 @@ func (repo *UserRepository) FindById(identifier int) (user domain.User, err erro
 
 func (repo *UserRepository) FindAll() (users domain.Users, err error) {
 	rows, err := repo.Query("SELECT id, first_name, last_name FROM users")
-	defer row.Close()
+	defer rows.Close()
 	if err != nil {
 		return
 	}
